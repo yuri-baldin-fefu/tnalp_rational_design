@@ -1,0 +1,1919 @@
+{
+ "interproscan-version": "5.77-108.0",
+"results": [ {
+  "sequence" : "MISPFLVLAIGTCLTNSLVPEKEKDPKYWRDQAQETLKYALELQKLNTNVAKNVIMFLGDGMGVSTVTAARILKGQLHHNPGEETRLEMDKFPFVALSKTYNTNAQVPDSAGTATAYLCGVKANEGTVGVSAATERSRCNTTQGNEVTSILRWAKDAGKSVGIVTTTRVNHATPSAAYAHSADRDWYSDNEMPPEALSQGCKDIAYQLMHNIRDIDVIMGGGRKYMYPKNKTDVEYESDEKARGTRLDGLDLVDTWKSFKPRYKHSHFIWNRTELLTLDPHNVDYLLGLFEPGDMQYELNRNNVTDPSLSEMVVVAIQILRKNPKGFFLLVEGGRIDHGHHEGKAKQALHEAVEMDRAIGQAGSLTSSEDTLTVVTADHSHVFTFGGYTPRGNSIFGLAPMLSDTDKKPFTAILYGNGPGYKVVGGERENVSMVDYAHNNYQAQSAVPLRHETHGGEDVAVFSKGPMAHLLHGVHEQNYVPHVMAYAACIGANLGHCAPASSAGSLAAGPLLLALALYPLSVLF",
+  "md5" : "001513c28b7d90db9461b49d1b911d60",
+  "matches" : [ {
+    "signature" : {
+      "accession" : "PIRSR601952-1",
+      "name" : "PIRSR601952-1",
+      "description" : null,
+      "type" : null,
+      "signatureLibraryRelease" : {
+        "library" : "PIRSR",
+        "version" : "2025_05"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 8,
+      "end" : 496,
+      "representative" : false,
+      "sites" : [ {
+        "description" : "ACT_SITE: Phosphoserine intermediate",
+        "numLocations" : 1,
+        "siteLocations" : [ {
+          "start" : 110,
+          "end" : 110,
+          "residue" : "S"
+        } ],
+        "label" : null,
+        "group" : 0,
+        "hmmStart" : 0,
+        "hmmEnd" : 0
+      } ],
+      "hmmStart" : 9,
+      "hmmEnd" : 499,
+      "hmmLength" : 500,
+      "evalue" : 0.0,
+      "score" : 758.2,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 2,
+      "location-fragments" : [ {
+        "start" : 8,
+        "end" : 496,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 0.0,
+    "score" : 758.2,
+    "scope" : null,
+    "model-ac" : "PIRSR601952-1"
+  }, {
+    "signature" : {
+      "accession" : "PTHR11596",
+      "name" : "ALKALINE PHOSPHATASE",
+      "description" : null,
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PANTHER",
+        "version" : "19.0"
+      },
+      "entry" : {
+        "accession" : "IPR001952",
+        "name" : "Alkaline_phosphatase",
+        "description" : "Alkaline phosphatase",
+        "type" : "FAMILY",
+        "goXRefs" : [ {
+          "name" : "phosphatase activity",
+          "databaseName" : "GO",
+          "category" : "MOLECULAR_FUNCTION",
+          "id" : "GO:0016791"
+        } ],
+        "pathwayXRefs" : [ {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-8935690"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-8935690"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-163125"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1483166"
+        }, {
+          "name" : "diethylphosphate degradation",
+          "databaseName" : "MetaCyc",
+          "id" : "PWY-5491"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6811438"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-6811438"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1483166"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-1483166"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-163125"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-8935690"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 9,
+      "end" : 498,
+      "representative" : true,
+      "hmmStart" : 10,
+      "hmmEnd" : 490,
+      "hmmLength" : 0,
+      "hmmBounds" : "INCOMPLETE",
+      "envelopeStart" : 1,
+      "envelopeEnd" : 518,
+      "location-fragments" : [ {
+        "start" : 9,
+        "end" : 498,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "accession" : "PTHR11596:SF74",
+    "name" : "ALKALINE PHOSPHATASE, TISSUE-NONSPECIFIC ISOZYME",
+    "evalue" : 0.0,
+    "score" : 730.6,
+    "proteinClass" : null,
+    "graftPoint" : "PTN002480792",
+    "goXRefs" : [ {
+      "name" : "dephosphorylation",
+      "databaseName" : "GO",
+      "category" : "BIOLOGICAL_PROCESS",
+      "id" : "GO:0016311"
+    }, {
+      "name" : "plasma membrane",
+      "databaseName" : "GO",
+      "category" : "CELLULAR_COMPONENT",
+      "id" : "GO:0005886"
+    }, {
+      "name" : "alkaline phosphatase activity",
+      "databaseName" : "GO",
+      "category" : "MOLECULAR_FUNCTION",
+      "id" : "GO:0004035"
+    } ],
+    "model-ac" : "PTHR11596:SF74"
+  }, {
+    "signature" : {
+      "accession" : "PS00123",
+      "name" : "ALKALINE_PHOSPHATASE",
+      "description" : "Alkaline phosphatase active site.",
+      "type" : "CONSERVED_SITE",
+      "signatureLibraryRelease" : {
+        "library" : "PROSITE_PATTERNS",
+        "version" : "2025_01"
+      },
+      "entry" : {
+        "accession" : "IPR018299",
+        "name" : "Alkaline_phosphatase_AS",
+        "description" : "Alkaline phosphatase, active site",
+        "type" : "ACTIVE_SITE",
+        "goXRefs" : [ {
+          "name" : "phosphatase activity",
+          "databaseName" : "GO",
+          "category" : "MOLECULAR_FUNCTION",
+          "id" : "GO:0016791"
+        } ],
+        "pathwayXRefs" : [ {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-8935690"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-8935690"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-163125"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1483166"
+        }, {
+          "name" : "diethylphosphate degradation",
+          "databaseName" : "MetaCyc",
+          "id" : "PWY-5491"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6811438"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-6811438"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1483166"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-1483166"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-163125"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-8935690"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 107,
+      "end" : 115,
+      "representative" : false,
+      "level" : "STRONG",
+      "cigarAlignment" : "1M1I7M",
+      "alignment" : "VpDSAGTAT",
+      "location-fragments" : [ {
+        "start" : 107,
+        "end" : 115,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "PS00123"
+  }, {
+    "signature" : {
+      "accession" : "PIRSR601952-2",
+      "name" : "PIRSR601952-2",
+      "description" : null,
+      "type" : null,
+      "signatureLibraryRelease" : {
+        "library" : "PIRSR",
+        "version" : "2025_05"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 8,
+      "end" : 496,
+      "representative" : false,
+      "sites" : [ {
+        "description" : "BINDING: Mg(2+) /ligand_id=\"ChEBI:CHEBI:18420\":CHEBI:18420\".",
+        "numLocations" : 1,
+        "siteLocations" : [ {
+          "start" : 171,
+          "end" : 171,
+          "residue" : "H"
+        } ],
+        "label" : null,
+        "group" : 0,
+        "hmmStart" : 0,
+        "hmmEnd" : 0
+      }, {
+        "description" : "BINDING: Zn(2+)",
+        "numLocations" : 6,
+        "siteLocations" : [ {
+          "start" : 60,
+          "end" : 60,
+          "residue" : "D"
+        }, {
+          "start" : 337,
+          "end" : 337,
+          "residue" : "D"
+        }, {
+          "start" : 378,
+          "end" : 378,
+          "residue" : "D"
+        }, {
+          "start" : 341,
+          "end" : 341,
+          "residue" : "H"
+        }, {
+          "start" : 454,
+          "end" : 454,
+          "residue" : "H"
+        }, {
+          "start" : 379,
+          "end" : 379,
+          "residue" : "H"
+        } ],
+        "label" : null,
+        "group" : 0,
+        "hmmStart" : 0,
+        "hmmEnd" : 0
+      }, {
+        "description" : "BINDING: Mg(2+)",
+        "numLocations" : 3,
+        "siteLocations" : [ {
+          "start" : 60,
+          "end" : 60,
+          "residue" : "D"
+        }, {
+          "start" : 332,
+          "end" : 332,
+          "residue" : "E"
+        }, {
+          "start" : 173,
+          "end" : 173,
+          "residue" : "T"
+        } ],
+        "label" : null,
+        "group" : 0,
+        "hmmStart" : 0,
+        "hmmEnd" : 0
+      } ],
+      "hmmStart" : 9,
+      "hmmEnd" : 499,
+      "hmmLength" : 500,
+      "evalue" : 0.0,
+      "score" : 758.2,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 2,
+      "location-fragments" : [ {
+        "start" : 8,
+        "end" : 496,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 0.0,
+    "score" : 758.2,
+    "scope" : null,
+    "model-ac" : "PIRSR601952-2"
+  }, {
+    "signature" : {
+      "accession" : "SM00098",
+      "name" : "alk_phosph_2",
+      "description" : null,
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "SMART",
+        "version" : "9.0"
+      },
+      "entry" : {
+        "accession" : "IPR001952",
+        "name" : "Alkaline_phosphatase",
+        "description" : "Alkaline phosphatase",
+        "type" : "FAMILY",
+        "goXRefs" : [ {
+          "name" : "phosphatase activity",
+          "databaseName" : "GO",
+          "category" : "MOLECULAR_FUNCTION",
+          "id" : "GO:0016791"
+        } ],
+        "pathwayXRefs" : [ {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-8935690"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-8935690"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-163125"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1483166"
+        }, {
+          "name" : "diethylphosphate degradation",
+          "databaseName" : "MetaCyc",
+          "id" : "PWY-5491"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6811438"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-6811438"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1483166"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-1483166"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-163125"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-8935690"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 52,
+      "end" : 491,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 541,
+      "hmmLength" : 541,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 0.0,
+      "score" : 936.7,
+      "location-fragments" : [ {
+        "start" : 52,
+        "end" : 491,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 0.0,
+    "score" : 936.7,
+    "model-ac" : "SM00098"
+  }, {
+    "signature" : {
+      "accession" : "NON_CYTOPLASMIC_DOMAIN",
+      "name" : "Non cytoplasmic domain",
+      "description" : "Region of a membrane-bound protein predicted to be outside the membrane, in the extracellular region.",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 21,
+      "end" : 524,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 21,
+        "end" : 524,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "NON_CYTOPLASMIC_DOMAIN"
+  }, {
+    "signature" : {
+      "accession" : "cd16012",
+      "name" : "ALP",
+      "description" : "ALP",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "CDD",
+        "version" : "3.21"
+      },
+      "entry" : {
+        "accession" : "IPR001952",
+        "name" : "Alkaline_phosphatase",
+        "description" : "Alkaline phosphatase",
+        "type" : "FAMILY",
+        "goXRefs" : [ {
+          "name" : "phosphatase activity",
+          "databaseName" : "GO",
+          "category" : "MOLECULAR_FUNCTION",
+          "id" : "GO:0016791"
+        } ],
+        "pathwayXRefs" : [ {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-8935690"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-8935690"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-163125"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1483166"
+        }, {
+          "name" : "diethylphosphate degradation",
+          "databaseName" : "MetaCyc",
+          "id" : "PWY-5491"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6811438"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-6811438"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1483166"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-1483166"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-163125"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-8935690"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 52,
+      "end" : 489,
+      "representative" : false,
+      "sites" : [ {
+        "description" : "homodimer interface",
+        "numLocations" : 32,
+        "siteLocations" : [ {
+          "start" : 96,
+          "end" : 96,
+          "residue" : "A"
+        }, {
+          "start" : 101,
+          "end" : 101,
+          "residue" : "Y"
+        }, {
+          "start" : 455,
+          "end" : 455,
+          "residue" : "G"
+        }, {
+          "start" : 472,
+          "end" : 472,
+          "residue" : "H"
+        }, {
+          "start" : 478,
+          "end" : 478,
+          "residue" : "N"
+        }, {
+          "start" : 453,
+          "end" : 453,
+          "residue" : "T"
+        }, {
+          "start" : 64,
+          "end" : 64,
+          "residue" : "V"
+        }, {
+          "start" : 107,
+          "end" : 107,
+          "residue" : "V"
+        }, {
+          "start" : 121,
+          "end" : 121,
+          "residue" : "V"
+        }, {
+          "start" : 65,
+          "end" : 65,
+          "residue" : "S"
+        }, {
+          "start" : 456,
+          "end" : 456,
+          "residue" : "G"
+        }, {
+          "start" : 103,
+          "end" : 103,
+          "residue" : "T"
+        }, {
+          "start" : 460,
+          "end" : 460,
+          "residue" : "A"
+        }, {
+          "start" : 475,
+          "end" : 475,
+          "residue" : "H"
+        }, {
+          "start" : 479,
+          "end" : 479,
+          "residue" : "Y"
+        }, {
+          "start" : 476,
+          "end" : 476,
+          "residue" : "E"
+        }, {
+          "start" : 474,
+          "end" : 474,
+          "residue" : "V"
+        }, {
+          "start" : 132,
+          "end" : 132,
+          "residue" : "A"
+        }, {
+          "start" : 457,
+          "end" : 457,
+          "residue" : "E"
+        }, {
+          "start" : 122,
+          "end" : 122,
+          "residue" : "K"
+        }, {
+          "start" : 473,
+          "end" : 473,
+          "residue" : "G"
+        }, {
+          "start" : 482,
+          "end" : 482,
+          "residue" : "H"
+        }, {
+          "start" : 95,
+          "end" : 95,
+          "residue" : "V"
+        }, {
+          "start" : 68,
+          "end" : 68,
+          "residue" : "T"
+        }, {
+          "start" : 458,
+          "end" : 458,
+          "residue" : "D"
+        }, {
+          "start" : 120,
+          "end" : 120,
+          "residue" : "G"
+        }, {
+          "start" : 470,
+          "end" : 470,
+          "residue" : "L"
+        }, {
+          "start" : 71,
+          "end" : 71,
+          "residue" : "R"
+        }, {
+          "start" : 99,
+          "end" : 99,
+          "residue" : "K"
+        }, {
+          "start" : 72,
+          "end" : 72,
+          "residue" : "I"
+        }, {
+          "start" : 97,
+          "end" : 97,
+          "residue" : "L"
+        }, {
+          "start" : 147,
+          "end" : 147,
+          "residue" : "V"
+        } ]
+      }, {
+        "description" : "active site",
+        "numLocations" : 11,
+        "siteLocations" : [ {
+          "start" : 184,
+          "end" : 184,
+          "residue" : "R"
+        }, {
+          "start" : 110,
+          "end" : 110,
+          "residue" : "S"
+        }, {
+          "start" : 60,
+          "end" : 60,
+          "residue" : "D"
+        }, {
+          "start" : 337,
+          "end" : 337,
+          "residue" : "D"
+        }, {
+          "start" : 332,
+          "end" : 332,
+          "residue" : "E"
+        }, {
+          "start" : 378,
+          "end" : 378,
+          "residue" : "D"
+        }, {
+          "start" : 341,
+          "end" : 341,
+          "residue" : "H"
+        }, {
+          "start" : 454,
+          "end" : 454,
+          "residue" : "H"
+        }, {
+          "start" : 173,
+          "end" : 173,
+          "residue" : "T"
+        }, {
+          "start" : 109,
+          "end" : 109,
+          "residue" : "D"
+        }, {
+          "start" : 379,
+          "end" : 379,
+          "residue" : "H"
+        } ]
+      }, {
+        "description" : "substrate binding site",
+        "numLocations" : 8,
+        "siteLocations" : [ {
+          "start" : 184,
+          "end" : 184,
+          "residue" : "R"
+        }, {
+          "start" : 110,
+          "end" : 110,
+          "residue" : "S"
+        }, {
+          "start" : 60,
+          "end" : 60,
+          "residue" : "D"
+        }, {
+          "start" : 337,
+          "end" : 337,
+          "residue" : "D"
+        }, {
+          "start" : 341,
+          "end" : 341,
+          "residue" : "H"
+        }, {
+          "start" : 454,
+          "end" : 454,
+          "residue" : "H"
+        }, {
+          "start" : 109,
+          "end" : 109,
+          "residue" : "D"
+        }, {
+          "start" : 379,
+          "end" : 379,
+          "residue" : "H"
+        } ]
+      } ],
+      "evalue" : 6.24949E-129,
+      "score" : 375.228,
+      "location-fragments" : [ {
+        "start" : 52,
+        "end" : 489,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "cd16012"
+  }, {
+    "signature" : {
+      "accession" : "SIGNAL_PEPTIDE_H_REGION",
+      "name" : "Signal peptide H-region",
+      "description" : "Hydrophobic region of a signal peptide.",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 5,
+      "end" : 15,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 5,
+        "end" : 15,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "SIGNAL_PEPTIDE_H_REGION"
+  }, {
+    "signature" : {
+      "accession" : "SIGNAL_PEPTIDE_C_REGION",
+      "name" : "Signal peptide C-region",
+      "description" : "C-terminal region of a signal peptide.",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 16,
+      "end" : 20,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 16,
+        "end" : 20,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "SIGNAL_PEPTIDE_C_REGION"
+  }, {
+    "signature" : {
+      "accession" : "SIGNAL_PEPTIDE",
+      "name" : "Signal Peptide",
+      "description" : "Signal peptide region",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 20,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 20,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "SIGNAL_PEPTIDE"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:3.40.720.10:FF:000008",
+      "name" : null,
+      "description" : "Alkaline phosphatase",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "FUNFAM",
+        "version" : "4.3.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 23,
+      "end" : 498,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 476,
+      "hmmLength" : 477,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 0.0,
+      "score" : 796.0,
+      "envelopeStart" : 23,
+      "envelopeEnd" : 498,
+      "postProcessed" : false,
+      "location-fragments" : [ {
+        "start" : 23,
+        "end" : 498,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 0.0,
+    "score" : 796.2,
+    "model-ac" : "3.40.720.10-FF-000008"
+  }, {
+    "signature" : {
+      "accession" : "PF00245",
+      "name" : "Alk_phosphatase",
+      "description" : "Alkaline phosphatase",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "38.1"
+      },
+      "entry" : {
+        "accession" : "IPR001952",
+        "name" : "Alkaline_phosphatase",
+        "description" : "Alkaline phosphatase",
+        "type" : "FAMILY",
+        "goXRefs" : [ {
+          "name" : "phosphatase activity",
+          "databaseName" : "GO",
+          "category" : "MOLECULAR_FUNCTION",
+          "id" : "GO:0016791"
+        } ],
+        "pathwayXRefs" : [ {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-8935690"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-8935690"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-163125"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1483166"
+        }, {
+          "name" : "diethylphosphate degradation",
+          "databaseName" : "MetaCyc",
+          "id" : "PWY-5491"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6811438"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-6811438"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1483166"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-1483166"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-163125"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-8935690"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 51,
+      "end" : 490,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 423,
+      "hmmLength" : 423,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 0.0,
+      "score" : 635.4,
+      "envelopeStart" : 51,
+      "envelopeEnd" : 490,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 51,
+        "end" : 490,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 0.0,
+    "score" : 635.6,
+    "model-ac" : "PF00245"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:3.40.720.10",
+      "name" : "Alkaline Phosphatase, subunit A",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : {
+        "accession" : "IPR017850",
+        "name" : "Alkaline_phosphatase_core_sf",
+        "description" : "Alkaline-phosphatase-like, core domain superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6814848"
+        }, {
+          "name" : "CS/DS degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-2024101"
+        }, {
+          "name" : "Metabolism of steroid hormones",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-196071"
+        }, {
+          "name" : "CS/DS degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2024101"
+        }, {
+          "name" : "Vitamin B5 (pantothenate) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-199220"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-9840310"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-CFA-6798695"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-6798695"
+        }, {
+          "name" : "Synthesis of glycosylphosphatidylinositol (GPI)",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-162710"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-6814848"
+        }, {
+          "name" : "Metabolism of steroid hormones",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-196071"
+        }, {
+          "name" : "Lysosome Vesicle Biogenesis",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-432720"
+        }, {
+          "name" : "Suppression of autophagy",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-9636569"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-6814848"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-196843"
+        }, {
+          "name" : "HS-GAG degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-2024096"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-2022857"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-8935690"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6798695"
+        }, {
+          "name" : "Metabolism of steroid hormones",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-196071"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-XTR-6798695"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-196843"
+        }, {
+          "name" : "Synthesis of glycosylphosphatidylinositol (GPI)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-162710"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-8935690"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-163125"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1663150"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-2022857"
+        }, {
+          "name" : "MPS IIIA - Sanfilippo syndrome A",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206307"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1483166"
+        }, {
+          "name" : "MPS IV - Morquio syndrome A",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206290"
+        }, {
+          "name" : "MPS II - Hunter syndrome (CS/DS degradation)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-9953078"
+        }, {
+          "name" : "MPS VI - Maroteaux-Lamy syndrome",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206285"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6811438"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6811438"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1663150"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-9840310"
+        }, {
+          "name" : "Prevention of phagosomal-lysosomal fusion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-9636383"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1483166"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-9840310"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-6798695"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-6814848"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SSC-6814848"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-CFA-2022857"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-6798695"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-CFA-1663150"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2022857"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-196843"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-DRE-6798695"
+        }, {
+          "name" : "Synthesis of glycosylphosphatidylinositol (GPI)",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-162710"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6814848"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-163125"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-CEL-196843"
+        }, {
+          "name" : "HS-GAG degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2024096"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-196843"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-8935690"
+        }, {
+          "name" : "Synthesis of glycosylphosphatidylinositol (GPI)",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-162710"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-1663150"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-9840310"
+        }, {
+          "name" : "Metabolism of steroid hormones",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-196071"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-9840310"
+        }, {
+          "name" : "MPS IIID - Sanfilippo syndrome D",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206305"
+        }, {
+          "name" : "MPS II - Hunter syndrome (HS-GAG degradation)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206296"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6798695"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-163125"
+        }, {
+          "name" : "Lysosome Vesicle Biogenesis",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-432720"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-6811438"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-DRE-6814848"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-196843"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6798695"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-9840310"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-1483166"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6811438"
+        }, {
+          "name" : "CS/DS degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-2024101"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-2022857"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-163125"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6814848"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-CFA-9840310"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-1663150"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 18,
+      "end" : 505,
+      "representative" : true,
+      "hmmStart" : 2,
+      "hmmEnd" : 471,
+      "hmmLength" : 484,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 0.0,
+      "score" : 682.5,
+      "envelopeStart" : 18,
+      "envelopeEnd" : 505,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 18,
+        "end" : 505,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 0.0,
+    "score" : 682.8,
+    "model-ac" : "3mk1A00"
+  }, {
+    "signature" : {
+      "accession" : "SIGNAL_PEPTIDE_N_REGION",
+      "name" : "Signal peptide N-region",
+      "description" : "N-terminal region of a signal peptide.",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 4,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 4,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "SIGNAL_PEPTIDE_N_REGION"
+  }, {
+    "signature" : {
+      "accession" : "PR00113",
+      "name" : "ALKPHPHTASE",
+      "description" : "Alkaline phosphatase signature",
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PRINTS",
+        "version" : "42.0"
+      },
+      "entry" : {
+        "accession" : "IPR001952",
+        "name" : "Alkaline_phosphatase",
+        "description" : "Alkaline phosphatase",
+        "type" : "FAMILY",
+        "goXRefs" : [ {
+          "name" : "phosphatase activity",
+          "databaseName" : "GO",
+          "category" : "MOLECULAR_FUNCTION",
+          "id" : "GO:0016791"
+        } ],
+        "pathwayXRefs" : [ {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-8935690"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-8935690"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-163125"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1483166"
+        }, {
+          "name" : "diethylphosphate degradation",
+          "databaseName" : "MetaCyc",
+          "id" : "PWY-5491"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6811438"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-163125"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-6811438"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1483166"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-1483166"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6811438"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-163125"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-8935690"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 51,
+      "end" : 71,
+      "representative" : false,
+      "pvalue" : 8.88E-16,
+      "score" : 76.55,
+      "motifNumber" : 1,
+      "location-fragments" : [ {
+        "start" : 51,
+        "end" : 71,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 107,
+      "end" : 122,
+      "representative" : false,
+      "pvalue" : 4.76E-12,
+      "score" : 79.06,
+      "motifNumber" : 2,
+      "location-fragments" : [ {
+        "start" : 107,
+        "end" : 122,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 154,
+      "end" : 174,
+      "representative" : false,
+      "pvalue" : 7.99E-15,
+      "score" : 70.6,
+      "motifNumber" : 3,
+      "location-fragments" : [ {
+        "start" : 154,
+        "end" : 174,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 214,
+      "end" : 224,
+      "representative" : false,
+      "pvalue" : 1.1E-7,
+      "score" : 72.05,
+      "motifNumber" : 4,
+      "location-fragments" : [ {
+        "start" : 214,
+        "end" : 224,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 308,
+      "end" : 337,
+      "representative" : false,
+      "pvalue" : 1.0E-16,
+      "score" : 62.33,
+      "motifNumber" : 5,
+      "location-fragments" : [ {
+        "start" : 308,
+        "end" : 337,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 3.2E-58,
+    "graphscan" : "IIIII",
+    "model-ac" : "PR00113"
+  }, {
+    "signature" : {
+      "accession" : "SignalP-noTM",
+      "name" : "SignalP-noTM",
+      "description" : null,
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "SIGNALP_EUK",
+        "version" : "4.1"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 17,
+      "representative" : false,
+      "score" : 0.622,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 17,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "orgType" : "EUK",
+    "model-ac" : "SignalP-noTM"
+  }, {
+    "signature" : {
+      "accession" : "SSF53649",
+      "name" : "Alkaline phosphatase-like",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "SUPERFAMILY",
+        "version" : "1.75"
+      },
+      "entry" : {
+        "accession" : "IPR017850",
+        "name" : "Alkaline_phosphatase_core_sf",
+        "description" : "Alkaline-phosphatase-like, core domain superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6814848"
+        }, {
+          "name" : "CS/DS degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-2024101"
+        }, {
+          "name" : "Metabolism of steroid hormones",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-196071"
+        }, {
+          "name" : "CS/DS degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2024101"
+        }, {
+          "name" : "Vitamin B5 (pantothenate) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-199220"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-9840310"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-CFA-6798695"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-6798695"
+        }, {
+          "name" : "Synthesis of glycosylphosphatidylinositol (GPI)",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-162710"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-6814848"
+        }, {
+          "name" : "Metabolism of steroid hormones",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-196071"
+        }, {
+          "name" : "Lysosome Vesicle Biogenesis",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-432720"
+        }, {
+          "name" : "Suppression of autophagy",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-9636569"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-6814848"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-196843"
+        }, {
+          "name" : "HS-GAG degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-2024096"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-2022857"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-8935690"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6798695"
+        }, {
+          "name" : "Metabolism of steroid hormones",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-196071"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-XTR-6798695"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-196843"
+        }, {
+          "name" : "Synthesis of glycosylphosphatidylinositol (GPI)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-162710"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-8935690"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-163125"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1663150"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-2022857"
+        }, {
+          "name" : "MPS IIIA - Sanfilippo syndrome A",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206307"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-1483166"
+        }, {
+          "name" : "MPS IV - Morquio syndrome A",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206290"
+        }, {
+          "name" : "MPS II - Hunter syndrome (CS/DS degradation)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-9953078"
+        }, {
+          "name" : "MPS VI - Maroteaux-Lamy syndrome",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206285"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6811438"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6811438"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1663150"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-9840310"
+        }, {
+          "name" : "Prevention of phagosomal-lysosomal fusion",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-9636383"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-1483166"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-9840310"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-6798695"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-6814848"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SSC-6814848"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-CFA-2022857"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-6798695"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-CFA-1663150"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2022857"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-196843"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-DRE-6798695"
+        }, {
+          "name" : "Synthesis of glycosylphosphatidylinositol (GPI)",
+          "databaseName" : "Reactome",
+          "id" : "R-SCE-162710"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6814848"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-163125"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-CEL-196843"
+        }, {
+          "name" : "HS-GAG degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2024096"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-196843"
+        }, {
+          "name" : "Digestion",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-8935690"
+        }, {
+          "name" : "Synthesis of glycosylphosphatidylinositol (GPI)",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-162710"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-1663150"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-9840310"
+        }, {
+          "name" : "Metabolism of steroid hormones",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-196071"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-9840310"
+        }, {
+          "name" : "MPS IIID - Sanfilippo syndrome D",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206305"
+        }, {
+          "name" : "MPS II - Hunter syndrome (HS-GAG degradation)",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-2206296"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6798695"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-163125"
+        }, {
+          "name" : "Lysosome Vesicle Biogenesis",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-432720"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-6811438"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-DRE-6814848"
+        }, {
+          "name" : "Vitamin B2 (riboflavin) metabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-SPO-196843"
+        }, {
+          "name" : "Neutrophil degranulation",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-6798695"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-9840310"
+        }, {
+          "name" : "Synthesis of PA",
+          "databaseName" : "Reactome",
+          "id" : "R-DME-1483166"
+        }, {
+          "name" : "Intra-Golgi traffic",
+          "databaseName" : "Reactome",
+          "id" : "R-MMU-6811438"
+        }, {
+          "name" : "CS/DS degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-2024101"
+        }, {
+          "name" : "Keratan sulfate degradation",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-2022857"
+        }, {
+          "name" : "Post-translational modification: synthesis of GPI-anchored proteins",
+          "databaseName" : "Reactome",
+          "id" : "R-RNO-163125"
+        }, {
+          "name" : "Glycerophospholipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-HSA-6814848"
+        }, {
+          "name" : "Glycosphingolipid catabolism",
+          "databaseName" : "Reactome",
+          "id" : "R-CFA-9840310"
+        }, {
+          "name" : "The activation of arylsulfatases",
+          "databaseName" : "Reactome",
+          "id" : "R-BTA-1663150"
+        } ]
+      }
+    },
+    "locations" : [ {
+      "start" : 20,
+      "end" : 492,
+      "representative" : false,
+      "hmmLength" : 479,
+      "location-fragments" : [ {
+        "start" : 20,
+        "end" : 492,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 0.0,
+    "model-ac" : "0037220"
+  } ],
+  "xref" : [ {
+    "name" : "TNALP",
+    "id" : "TNALP"
+  } ]
+} ]
+}
