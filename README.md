@@ -33,9 +33,11 @@
 ## Воспроизведение 
 
 Мутации: `data/muts-list`
+
 Python-скрипты для визуализации: `scripts/plots`
 
 Документация FoldX: `https://foldxsuite.crg.eu/documentation`
+
 Документация GROMACS: `https://manual.gromacs.org`
 
 Авторы: Юрий Балдин, Юлия Горошкова
